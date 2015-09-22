@@ -8,4 +8,4 @@ OdbResource is a library containing implementations of a connection pool and Tom
 
 [Find the API documentation here.](http://skwidge.github.io/OdbResource/doc/api/)
 
-[Find the discussion of the purpose behind this project here.](http://skwidge.github.io/OdbResource/doc/whitepaper.html)
+[Find the discussion of the purpose of this project here.](http://skwidge.github.io/OdbResource/doc/whitepaper.html)
