@@ -9,3 +9,5 @@ OdbResource is a library containing implementations of a connection pool and Tom
 [Find the API documentation here.](http://skwidge.github.io/OdbResource/doc/api/)
 
 [Find the discussion of the purpose of this project here.](http://skwidge.github.io/OdbResource/doc/whitepaper.html)
+
+OdbResource is released under the [Apache 2.0 License](http://www.apache.org/licenses/LICENSE-2.0) the same as [OrientDB](http://orientdb.com/download/)
