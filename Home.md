@@ -1,6 +1,6 @@
 Welcome to the OdbResource wiki!
 
-OdbResource is a library containing implementations of a connection pool and Tomcat authentication realm for embedded OrientDB graph databases. In an ideal world this will be replaced by something more tightly integrated with OrientDB, but this is sufficient for a proof of concept.
+OdbResource is a JNDI object factory and Tomcat authentication realm for OrientDB graph databases. It supports running an OrientDB database embedded in a Tomcat web application or as a standalone server.
 
 [Releases](https://github.com/skwidge/OdbResource/releases) contain the OrientDB libraries and their dependencies as well.
 
