@@ -1,6 +1,6 @@
 Welcome to the OdbResource wiki!
 
-OdbResource is a JNDI object factory and Tomcat authentication realm for OrientDB graph databases. It supports running an OrientDB database embedded in a Tomcat web application or as a standalone server.
+OdbResource is a JNDI object factory and Tomcat authentication realm for OrientDB databases. It supports running an OrientDB database embedded in a Tomcat web application or as a standalone server.
 
 [Releases](https://github.com/skwidge/OdbResource/releases) contain the OrientDB libraries and their dependencies as well.
 
