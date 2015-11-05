@@ -8,6 +8,6 @@ OdbResource is a JNDI object factory and Tomcat authentication realm for OrientD
 
 [Find the API documentation here.](http://skwidge.github.io/OdbResource/doc/api/)
 
-[Find the discussion of the purpose of this project here.](http://skwidge.github.io/OdbResource/doc/whitepaper.html)
+[Find the discussion of the purpose of this project here.](http://skwidge.github.io/OdbResource/doc/whitepaper.html) Although some of this is now redundant.
 
 OdbResource is released under the [Apache 2.0 License](http://www.apache.org/licenses/LICENSE-2.0) the same as [OrientDB](http://orientdb.com/download/)
